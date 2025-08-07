@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "random": {
+      "command": "fastmcp",
+      "args": [
+        "run",
+        "server.py"
+      ],
+      "cwd": "."
+    }
+  }
+}
